@@ -10,7 +10,25 @@
   --clr-dark-bg: hsla(0, 0%, 10%, 1);
   --clr-overlay: hsla(0, 0%, 85%, 1);
 
-  /* FONTS-SIZES AND WEIGHTS*/
+  /* FONTS SIZES */
+  --fs-16: 1rem;
+  --fs-16_18: clamp(1rem, calc(0.964rem + 0.179vw), 1.125rem);
+  --fs-16_24: clamp(1rem, calc(0.857rem + 0.714vw), 1.5rem);
+  --fs-16_20: clamp(1rem, calc(0.929rem + 0.357vw), 1.25rem);
+  --fs-14_18: clamp(0.875rem, calc(0.804rem + 0.357vw), 1.125rem);
+  --fs-18_32: clamp(1.125rem, calc(0.875rem + 1.25vw), 2rem);
+  --fs-20_24: clamp(1.25rem, calc(1.179rem + 0.357vw), 1.5rem);
+  --fs-24_32: clamp(1.5rem, calc(1.357rem + 0.714vw), 2rem);
+  --fs-32_60: clamp(2rem, calc(1.5rem + 2.5vw), 3.75rem);
+  --fs-40_80: clamp(2.5rem, calc(1.786rem + 3.571vw), 5rem);
+
+  /* FONT WEIGHTS */
+  --fw-title: 500;
+  --fw-regular: 400;
+
+  /* LETTER SPACING */
+  --ls-large: 3%;
+  --ls-regular: 2%;
 
   /* BORDER RADIUS */
   --rad-button: 99px;
@@ -21,17 +39,17 @@
   --rad-full: 100%;
 
   /* SPACING */
-  --spcn-secn-pad-block: ;
-  --spcn-secn-pad-inline: ;
-  
-  
-
-
+  --spcn-secn-pad-inline: clamp(min(5%, 16px), calc(3.429px + 3.929vw), 60px);
+  --spcn-secn-pad-block-40: clamp(40px, calc(28.571px + 3.571vw), 80px);
+  --spcn-secn-pad-block-48: clamp(48px, calc(27.429px + 6.429vw), 120px);
+  --spcn-secn-pad-block-60: clamp(60px, calc(42.857px + 5.357vw), 120px);
 }
 
 html,
 body {
   font-family: "Inter", sans-serif;
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--ls-regular);
 }
 
 body {
