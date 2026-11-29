@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cambo&display=swap");
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 5%;
+}
+
+.nav__logo {
+  color: #3b82f6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav__links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav__links a {
+  color: #555;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.nav__links a.active {
+  color: #3b82f6;
+}
+
+.nav__btn {
+  background: #3b82f6;
+  color: #fff;
+  padding: 0.6rem 1.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
