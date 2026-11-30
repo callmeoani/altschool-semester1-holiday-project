@@ -1,9 +1,88 @@
 /* ============HERO SECTION =================== */
+section.hero {
+  padding-inline: var(--spcn-secn-pad-inline-16_60);
 
+  & .hero-img-container {
+    position: relative;
+    max-inline-size: 40.375rem;
+    margin-inline: auto;
+    /* background-color: green; */
+
+    & > p {
+      background-color: var(--clr-light);
+      border: 1px solid var(--clr-border);
+      border-radius: clamp(0.625rem, calc(0.305rem + 1.366vw), 1.5rem);
+      display: flex;
+      align-items: center;
+      padding-inline: 1rem;
+      padding-block: clamp(0.5rem, calc(0.317rem + 0.78vw), 1rem);
+      width: fit-content;
+      text-transform: capitalize;
+      text-align: center;
+      font-size: var(--fs-12_18);
+      color: var(--clr-pri-grey-text);
+      gap: 0.5rem;
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline-end: 0;
+
+      & span {
+        color: var(--clr-pri);
+        font-size: var(--fs-20_48);
+        font-weight: var(--fw-extra);
+      }
+    }
+
+    & > div:not(.hero-img-wrapper) {
+      background-color: var(--clr-light);
+      position: absolute;
+      inset-block-end: 0;
+      inset-inline-start: 0;
+      border: 1px solid var(--clr-border);
+      border-radius: clamp(0.625rem, calc(0.396rem + 0.976vw), 1.25rem);
+      padding-inline: 1rem;
+      padding-block: clamp(0.5rem, calc(0.317rem + 0.78vw), 1rem);
+      width: fit-content;
+      font-size: var(--fs-12_18);
+      color: var(--clr-pri-grey-text);
+      
+
+      & p:first-child {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-block: clamp(0.5rem, calc(0.317rem + 0.78vw), 1rem);
+        color: var(--clr-pri);
+        font-weight: var(--fw-extra);
+        font-size: var(--fs-20_40);
+
+        & span {
+          display: flex;
+
+          & img:not(:first-child) {
+            position: relative;
+            margin-inline-start: -20px;
+          }
+        }
+      }
+    }
+
+    & div.hero-img-wrapper {
+      border-radius: var(--rad-hero-img);
+      padding-block-start: clamp(0.756rem, calc(0.187rem + 2.429vw), 2.313rem);
+      padding-block-end: clamp(3.022rem, calc(2.505rem + 2.209vw), 4.438rem);
+      padding-inline-end: clamp(0.809rem, calc(-0.221rem + 4.395vw), 3.625rem);
+      padding-inline-start: clamp(1.268rem, calc(0.862rem + 1.729vw), 2.375rem);
+
+       & img {
+        border-radius: var(--rad-hero-img);
+       }
+    }
+  }
+}
 
 /* ============EXPERTISE SECTION =================== */
 /* ============STATS SECTION =================== */
 /* ============FEATURES SECTION =================== */
 /* ============TESTIMONIALS SECTION =================== */
 /* ============ARTICLES SECTION =================== */
-
