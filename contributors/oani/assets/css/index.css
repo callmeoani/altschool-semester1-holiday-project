@@ -4,11 +4,41 @@
   --clr-pri-grey-text: hsla(0, 0%, 50%, 1);
   --clr-sec-gry-text: hsla(0, 0%, 80%, 1);
   --clr-dark-text: hsla(0, 0%, 7%, 1);
-  --clr-light: hsl(0, 0%, 100%);
+  /* --clr-light: hsl(0, 0%, 100%); */
+  --clr-light: hsla(0, 0%, 100%, 1);
   --clr-card-bg: hsla(0, 0%, 97%, 1);
   --clr-icon-bg: hsla(0, 0%, 90%, 1);
   --clr-dark-bg: hsla(0, 0%, 10%, 1);
   --clr-overlay: hsla(0, 0%, 85%, 1);
+  --clr-border: hsla(214, 84%, 96%, 1);
+
+  /* FONTS SIZES */
+  --fs-12_18: clamp(0.75rem, calc(0.618rem + 0.563vw), 1.125rem);
+  --fs-12_20: clamp(0.75rem, calc(0.574rem + 0.751vw), 1.25rem);
+  --fs-14_18: clamp(0.875rem, calc(0.787rem + 0.376vw), 1.125rem);
+  --fs-16: 1rem;
+  --fs-16_18: clamp(1rem, calc(0.956rem + 0.188vw), 1.125rem);
+  --fs-16_20: clamp(1rem, calc(0.912rem + 0.376vw), 1.25rem);
+  --fs-16_24: clamp(1rem, calc(0.824rem + 0.751vw), 1.5rem);
+  --fs-18_32: clamp(1.125rem, calc(0.817rem + 1.315vw), 2rem);
+  --fs-20_24: clamp(1.25rem, calc(1.162rem + 0.376vw), 1.5rem);
+  --fs-20_40: clamp(1.25rem, calc(0.81rem + 1.878vw), 2.5rem);
+  --fs-20_48: clamp(1.25rem, calc(0.634rem + 2.629vw), 3rem);
+  --fs-24_32: clamp(1.5rem, calc(1.324rem + 0.751vw), 2rem);
+  --fs-32_60: clamp(2rem, calc(1.384rem + 2.629vw), 3.75rem);
+  --fs-40_80: clamp(2.5rem, calc(1.62rem + 3.756vw), 5rem);
+
+  /* FONT WEIGHTS */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 600;
+
+  /* LETTER SPACING */
+  --ls-large: -3%;
+  --ls-regular: -2%;
+
+  /* BORDER RADIUS */
+  --rad-99: 99px;
 
   /* FONTS-SIZES AND WEIGHTS*/
 
@@ -19,26 +49,32 @@
   --rad-24: 24px;
   --rad-16: 16px;
   --rad-full: 100%;
+  --rad-hero-img: clamp(1.056rem, calc(0.757rem + 1.278vw), 1.875rem);
 
   /* SPACING */
-  --spcn-secn-pad-block: ;
-  --spcn-secn-pad-inline: ;
-  
-  
-
+  --spcn-secn-pad-inline: clamp(min(5%, 16px), calc(3.429px + 3.929vw), 60px);
+  --spcn-secn-pad-block-40: clamp(40px, calc(28.571px + 3.571vw), 80px);
+  --spcn-secn-pad-block-48: clamp(48px, calc(27.429px + 6.429vw), 120px);
+  --spcn-secn-pad-block-60: clamp(60px, calc(42.857px + 5.357vw), 120px);
+  --spcn-secn-pad-inline-16_60: clamp(1rem, calc(-0.006rem + 4.293vw), 3.75rem);
+ 
 
 }
 
 html,
 body {
   font-family: "Inter", sans-serif;
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--ls-regular);
 }
 
 body {
   display: flex;
   flex-direction: column;
   position: relative;
-  background-color: #ccc;
+  min-width: 23.4375rem;
+  max-width: 90rem;
+  margin-inline: auto;
 }
 
 main {
@@ -46,4 +82,63 @@ main {
 }
 
 .badge {
+  color: var(--clr-pri);
+  background-color: hsla(217, 100%, 97%, 1);
+  border-radius: var(--rad-99);
+  width: fit-content;
+  max-width: 583px;
+  display: flex;
+  align-items: center;
+  padding-block: 10px;
+  padding-inline: clamp(1rem, calc(0.824rem + 0.751vw), 1.5rem);
+  gap: clamp(0.5rem, calc(0.324rem + 0.751vw), 1rem);
+  font-size: clamp(0.75rem, calc(0.574rem + 0.751vw), 1.25rem);
+
+
+  & img {
+    min-inline-size: 16px;
+    min-block-size: 16px;
+    inline-size: clamp(1rem, calc(0.824rem + 0.751vw), 1.5rem);
+    block-size: clamp(1rem, calc(0.824rem + 0.751vw), 1.5rem);
+  }
+}
+
+:is(h1, h3, h4, h5, h6, p) > span.colored {
+  color: var(--clr-pri);
+  font-style: italic;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  cursor: pointer;
+  padding-block: clamp(0.75rem, calc(0.662rem + 0.376vw), 1rem);
+  width: 100%;
+  text-decoration: none;
+  letter-spacing: 2%;
+  flex: 1;
+
+  &:hover {
+    transform: translateY(-2px);
+    transition: ease-in-out;
+    font-weight: var(--fw-bold);
+  }
+
+  &.solid {
+    color: var(--clr-light);
+    background-color: var(--clr-pri);
+  }
+
+  &.outline-pri {
+    color: var(--clr-pri);
+    border: solid 1px var(--clr-pri);
+    gap: 8px;
+  }
+  &.outline-white {
+    color: var(--clr-light);
+    border: solid 1px var(--clr-light);
+    gap: 8px;
+  }
 }
