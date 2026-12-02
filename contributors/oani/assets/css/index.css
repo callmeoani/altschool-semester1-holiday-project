@@ -39,6 +39,11 @@
 
   /* BORDER RADIUS */
   --rad-99: 99px;
+
+  /* FONTS-SIZES AND WEIGHTS*/
+
+  /* BORDER RADIUS */
+  --rad-button: 99px;
   --rad-20: 20px;
   --rad-30: 30px;
   --rad-24: 24px;
@@ -52,6 +57,8 @@
   --spcn-secn-pad-block-48: clamp(48px, calc(27.429px + 6.429vw), 120px);
   --spcn-secn-pad-block-60: clamp(60px, calc(42.857px + 5.357vw), 120px);
   --spcn-secn-pad-inline-16_60: clamp(1rem, calc(-0.006rem + 4.293vw), 3.75rem);
+ 
+
 }
 
 html,
