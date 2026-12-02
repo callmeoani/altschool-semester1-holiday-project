@@ -1,7 +1,19 @@
-a{
+a {
   &:hover {
     opacity: 0.8;
     transform: scale(1.05) translateY(-4px);
 
   }
+}
+
+#francis-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0.5rem;
+  max-width: 120px;
+  max-height: 100px;
+  padding: 8px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
 }
